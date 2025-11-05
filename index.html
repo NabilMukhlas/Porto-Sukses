@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio - Nabil</title>
+
+  <!-- Hubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tambahkan Font Awesome untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="profile-container">
+        <div class="avatar">
+  <img src="asset/img.png" alt="Foto Profil">
+</div>
+
+        <div class="profile">
+          <h1>Nabil Mukhlas Priyo Santoso</h1>
+          <p class="muted">Web Developer • Designer • Game Developer</p>
+          <div class="social">
+            <a href="https://www.facebook.com/nabil.mukhlas.5?locale=id_ID" target="_blank" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://github.com/NabilMukhlas" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nabil-mukhlas-undefined-95aa2835a/" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="intro-text">
+        <p class="muted">
+  <a href="pengalaman.html" class="experience-link">Pengalaman Saya</a>
+</p>
+<p>Game Developer — jelajahi pengalaman saya dalam pembuatan game dan proyek kreatif.</p>
+
+      </div>
+    </header>
+
+    <main class="card">
+      <h2>Kontak Saya</h2>
+      <p class="muted">Lengkapi form ini</p>
+
+      <form id="contactForm" method="POST">
+        <label for="name">Nama</label>
+        <input id="name" name="name" type="text" required placeholder="Nama lengkap">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="email@domain.com">
+
+        <label for="subject">Subjek</label>
+        <input id="subject" name="subject" type="text" placeholder="Judul pesan">
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" required placeholder="Tulis pesan Anda di sini..."></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+        <p id="formStatus" class="muted"></p>
+      </form>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Nabil  — Portofolio Pribadi
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
